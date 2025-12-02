@@ -5,7 +5,7 @@ variable "cluster_identifier" {
 
 variable "db_name" {
   type = string
-default = "mydb"
+default = "mydb1"
 }
 
 variable "master_user" {
